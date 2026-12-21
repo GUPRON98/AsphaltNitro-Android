@@ -2,7 +2,7 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh AsphaltNitro-v1.1.2.apk](AsphaltNitro-v1.1.2.apk)** · Android 5.0 ke atas
+**[Unduh AsphaltNitro-v1.1.2.apk](../../releases)** · Android 5.0 ke atas
 
 Asphalt Nitro (Gameloft) — game Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
